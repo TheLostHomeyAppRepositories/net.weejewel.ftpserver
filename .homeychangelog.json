@@ -16,5 +16,8 @@
   },
   "1.1.1": {
     "en": "Show a welcome message on the timeline."
+  },
+  "1.2.0": {
+    "en": "Automatically choose another port if 2100 or 8000 is in use."
   }
 }
